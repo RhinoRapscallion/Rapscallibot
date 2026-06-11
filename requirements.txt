@@ -1,0 +1,8 @@
+requests
+Flask
+Flask-SocketIO
+python-engineio
+python-socketio
+websockets
+websocket-client
+colorsys

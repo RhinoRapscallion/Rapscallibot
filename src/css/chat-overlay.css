@@ -1,0 +1,68 @@
+body {
+    font-family: monospace;
+    font-size: 20px;
+    background-color: #00000000;
+}
+
+.message-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.message {
+    display: block;
+    margin: 5px;
+    padding: 5px;
+    height: fit-content;
+    border-bottom: 10px solid;
+    border-left: 10px solid;
+    border-radius: 20px 0px;
+    background-color: #FFFFFF;
+    text-wrap: nowrap;
+    position: relative;
+    animation-name: chatPopup;
+    animation-duration: 250ms;
+}
+
+.message-text {
+    text-wrap: wrap;
+    word-break: break-word;
+    color: black;
+    margin-left: 10px;
+    
+}
+
+.username {
+    border-color: inherit;
+    width: fit-content;
+    font-style: italic;
+    padding-bottom: 2px;
+}
+
+.small-emote {
+    height: 1.4em;
+    vertical-align: bottom;
+}
+
+.badge {
+    padding-left: 2px;
+    padding-right: 2px;
+    height: 1em;
+    vertical-align: center;
+}
+
+.big-emote {
+    height: 60px;
+}
+
+p { margin: 0; }
+
+@keyframes chatPopup {
+    from { left: -100vw}
+    to { left: 0vw; }
+}
